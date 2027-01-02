@@ -77,3 +77,42 @@ Summary of Networking Protocols
 - Faster with lower overhead than TCP in many situations.
 - Does not guarantee delivery or packet order.
 - Used in online gaming, video streaming and DNS queries.
+
+<!-- How Internet Works -->
+
+       USER
+         |
+         v
+      BROWSER
+         |
+         v
+        DNS
+         |
+         v
+       ROUTER
+         |
+         v
+        ISP
+         |
+         v
+      INTERNET
+         |
+         v
+       SERVER
+         |
+         v
+      DATABASE
+         |
+         v
+       SERVER
+         |
+         v
+      RESPONSE
+         |
+         v
+      BROWSER
+
+- Frontend (React): Sends requests to the backend.
+- Backend (Node.js + Express): Receives requests and processes business logic.
+- Database (MongoDB / SQL): Stores and retrieves information.
+- Internet: Allows these systems to communicate.
