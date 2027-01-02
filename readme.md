@@ -116,3 +116,19 @@ Summary of Networking Protocols
 - Backend (Node.js + Express): Receives requests and processes business logic.
 - Database (MongoDB / SQL): Stores and retrieves information.
 - Internet: Allows these systems to communicate.
+
+<!-- HTTP status codes -->
+ 
+Code	Meaning
+200     OK
+201     Created
+204     No Content
+301     Moved Permanently
+400     Bad Request
+401     Unauthorized
+403     Forbidden
+404     Not Found
+500     Internal Server Error
+502     Bad Gateway
+503     Service Unavailable
+
